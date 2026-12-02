@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 9 — Activity Handouts · Research Summaries &amp; Editorials</title>
+<style>
+  :root{
+    --navy:#1F2A5E; --gold:#C9A227; --ink:#1B2340; --muted:#4A5372;
+    --bg:#F3F5FA; --card:#FFFFFF; --border:#D3D9E6;
+    --green:#E6F3EA; --greenDk:#2E7D4F; --blue:#DCE6FA;
+  }
+  *{box-sizing:border-box}
+  html{font-size:18px}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Calibri,"Segoe UI",Carlito,Arial,sans-serif;line-height:1.5}
+  h1,h2,h3{font-family:Cambria,Georgia,"Times New Roman",serif;color:var(--navy);line-height:1.25;margin:0}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px 60px}
+
+  header.site{background:var(--navy);color:#fff;padding:36px 20px 30px}
+  header.site .wrap{padding-bottom:0}
+  .kicker{font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-size:1rem}
+  header.site h1{color:#fff;font-size:2.2rem;margin:.3rem 0 .2rem}
+  header.site p{margin:0;color:#D7DDF0;font-style:italic}
+  nav.toc{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  nav.toc a{color:#fff;text-decoration:none;border:1.5px solid var(--gold);border-radius:8px;padding:6px 14px;background:#26336E}
+  nav.toc a:hover,nav.toc a:focus{background:var(--gold);color:var(--navy)}
+  .toolbar{display:flex;justify-content:flex-end;gap:10px;margin:20px 0 0}
+  button{font:inherit;font-size:1rem;cursor:pointer;border-radius:8px;border:1.5px solid var(--navy);padding:6px 16px;background:#fff;color:var(--navy)}
+  button.primary{background:var(--navy);color:#fff}
+
+  .card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:22px 26px;margin-top:22px;box-shadow:0 2px 6px rgba(31,42,94,.06)}
+  .names{display:grid;grid-template-columns:2fr 2fr 1fr;gap:16px}
+  label{display:block;font-weight:700;color:var(--navy)}
+  input[type=text],input[type=date],textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);border:1px solid var(--border);border-radius:6px;padding:8px 10px;background:#fff;margin-top:4px}
+  textarea{resize:vertical;line-height:1.6}
+  input:focus,textarea:focus{outline:3px solid rgba(201,162,39,.45);border-color:var(--gold)}
+
+  .howto ul{margin:.5rem 0 0;padding-left:1.2rem}
+  .howto li{margin:.25rem 0}
+
+  section.handout{margin-top:46px}
+  .hhead{background:var(--navy);color:#fff;border-radius:10px 10px 0 0;padding:18px 26px}
+  .hhead h2{color:#fff;font-size:1.75rem;margin-top:.2rem}
+  .hbody{background:var(--card);border:1px solid var(--border);border-top:0;border-radius:0 0 10px 10px;padding:6px 26px 26px}
+  .hbody h3{font-size:1.3rem;margin:26px 0 8px}
+  .intro{font-size:1.05rem;margin:18px 0 0}
+  .field{margin-top:18px}
+
+  .checklist{list-style:none;padding:0;margin:0}
+  .checklist li{display:flex;gap:12px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #EEF1F7}
+  .checklist input{width:22px;height:22px;margin-top:3px;flex:none;accent-color:var(--navy)}
+
+  table{width:100%;border-collapse:collapse;margin-top:8px}
+  th,td{border:1px solid var(--border);padding:8px;vertical-align:top;text-align:left}
+  th{background:var(--navy);color:#fff;font-weight:700}
+  td textarea{border:0;padding:4px;margin:0;min-height:70px}
+  select{font:inherit;font-size:1rem;width:100%;padding:6px;border:1px solid var(--border);border-radius:6px;background:#fff;color:var(--ink)}
+  .verdict-print{display:none}
+
+  .tip{border-radius:10px;padding:16px 20px;margin-top:22px}
+  .tip h3{margin:0 0 6px;font-size:1.2rem}
+  .tip ul{margin:0;padding-left:1.2rem}
+  .tip.green{background:var(--green)} .tip.green h3{color:var(--greenDk)}
+  .tip.blue{background:var(--blue)}
+  .counter{font-size:1rem;color:var(--muted);text-align:right;margin-top:4px}
+  .counter.ok{color:var(--greenDk);font-weight:700}
+
+  .reminder{background:var(--navy);color:#fff;border-radius:10px;padding:20px 26px;margin-top:30px}
+  .reminder h3{color:var(--gold);margin:0 0 8px;font-size:1.3rem}
+  .reminder ul{margin:0;padding-left:1.2rem}
+  footer{color:var(--muted);text-align:center;margin-top:40px;font-size:1rem}
+
+  .note{background:var(--bg);border-radius:8px;padding:10px 14px;margin:12px 0 0}
+  .step{display:flex;align-items:center;gap:12px;margin:30px 0 6px}
+  .step .num{flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--navy);font-weight:700;display:flex;align-items:center;justify-content:center}
+  .step h3{margin:0}
+  .time{font-family:Calibri,"Segoe UI",Carlito,Arial,sans-serif;font-size:1rem;font-weight:400;color:var(--muted);margin-left:6px}
+  .hbody p{margin:.5rem 0}
+  h4{font-family:Cambria,Georgia,serif;color:var(--navy);margin:0 0 4px;font-size:1.1rem}
+  h4.q{margin:16px 0 2px}
+  .tools{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:10px}
+  .tool{border:1px solid var(--border);border-radius:10px;padding:14px 16px;background:#fff}
+  .tool p{margin:0}
+  table.defs td:first-child{width:22%;white-space:nowrap}
+  .tip.gray{background:var(--bg);border:1px solid var(--border)}
+  .tip p{margin:.35rem 0}
+  ol.method{margin:.4rem 0 0;padding-left:1.4rem} ol.method li{margin:.2rem 0}
+  .compare{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 6px}
+  .box{border-radius:10px;padding:14px 16px;border:1px solid var(--border)}
+  .box p{margin:0 0 .4rem}
+  .box .why{font-size:1rem;color:var(--muted);margin:0}
+  .box.neutral{background:#fff}
+  .box.bad{background:#FBEAEA;border-color:#EBC3C4} .box.bad h4{color:#B3363A}
+  .box.good{background:var(--green);border-color:#BFDCC8} .box.good h4{color:var(--greenDk)}
+  .compare.two{grid-template-columns:repeat(2,1fr)}
+  @media (max-width:760px){.tools,.compare,.compare.two{grid-template-columns:1fr}}
+  table.defs td::before{content:none}
+  @media print{.note,.tip,.box,.step .num{-webkit-print-color-adjust:exact;print-color-adjust:exact}.tools,.compare{break-inside:avoid}}
+  @media (max-width:640px){
+    .names{grid-template-columns:1fr}
+    header.site h1{font-size:1.7rem}
+    table,thead,tbody,tr,th,td{display:block}
+    thead{display:none}
+    td{border:0;border-bottom:1px solid var(--border)}
+    tr{border:1px solid var(--border);border-radius:8px;margin-bottom:10px}
+    td::before{content:attr(data-label);display:block;font-weight:700;color:var(--navy)}
+  }
+  @media print{
+    html{font-size:17px}
+    body{background:#fff}
+    header.site{background:#fff;color:var(--ink);padding:0 0 10px;border-bottom:2px solid var(--navy)}
+    header.site h1{color:var(--navy)} header.site p{color:var(--muted)}
+    nav.toc,.toolbar,.counter{display:none}
+    .card,.hbody{box-shadow:none}
+    section.handout{break-before:page;margin-top:0}
+    .hhead{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .reminder,.tip,th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    textarea{border:0;border-bottom:1px solid #999;border-radius:0;resize:none}
+    select{display:none} .verdict-print{display:block}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="kicker">Approach International Student Center · Expository Writing with AI · Fall Quarter 2026</div>
+    <h1>Week 9 — Activity Handouts</h1>
+    <p>Research Summaries &amp; Editorials · Part 3 — Applied Genres</p>
+    <nav class="toc" aria-label="Handouts">
+      <a href="#warm-up">Warm-up · Headlines</a>
+      <a href="#handout-a">A · Research with AI &amp; Summarise</a>
+      <a href="#handout-b">B · Source Check</a>
+      <a href="#handout-c">C · Editorial Planner &amp; Fishbowl</a>
+      <a href="#handout-d">D · AI Comparison &amp; Wrap-up</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="toolbar">
+    <button type="button" id="clear">Clear my answers</button>
+    <button type="button" class="primary" onclick="window.print()">Print / save as PDF</button>
+  </div>
+
+  <div class="card names">
+    <div><label for="name">Name</label><input type="text" id="name"></div>
+    <div><label for="partner">Partner</label><input type="text" id="partner"></div>
+    <div><label for="date">Date</label><input type="date" id="date"></div>
+  </div>
+
+  <div class="card howto">
+    <h2 style="font-size:1.4rem">How to use these handouts</h2>
+    <ul>
+      <li><strong>Warm-up — Headline Analysis:</strong> predict the thesis behind five opinion headlines (Block 1 warm-up).</li>
+      <li><strong>Handout A — Research with AI, Summarise in Your Words:</strong> research a topic with AI, then write a 250-word summary in your own words (Block 1 hands-on).</li>
+      <li><strong>Handout B — Source Check:</strong> check that the sources in your summary are real and correct (Block 1).</li>
+      <li><strong>Handout C — Editorial Planner &amp; Fishbowl Notes:</strong> structure your op-ed and review others (Block 2).</li>
+      <li><strong>Handout D — AI Comparison &amp; Wrap-up:</strong> judge your editorial against the AI's, then plan Writing Task 7 (Block 2).</li>
+    </ul>
+  </div>
+
+  <!-- WARM-UP -->
+  <section class="handout" id="warm-up">
+    <div class="hhead">
+      <div class="kicker">Warm-up · Block 1 — 10 minutes · with a partner</div>
+      <h2>Headline Analysis</h2>
+    </div>
+    <div class="hbody">
+      <p class="intro">Read five opinion headlines and predict each article's thesis. A headline promises a thesis. By the end of today you'll write both kinds.</p>
+      <table>
+        <thead><tr><th style="width:32%">Headline</th><th>What is the writer's main claim?</th><th>What evidence would they need?</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Headline"><em>“Why Remote Work Is Quietly Killing Innovation”</em></td><td data-label="Writer's main claim"><textarea aria-label="Claim 1"></textarea></td><td data-label="Evidence they'd need"><textarea aria-label="Evidence 1"></textarea></td></tr>
+          <tr><td data-label="Headline"><em>“Cities Should Ban Cars from Their Centres — Now”</em></td><td data-label="Writer's main claim"><textarea aria-label="Claim 2"></textarea></td><td data-label="Evidence they'd need"><textarea aria-label="Evidence 2"></textarea></td></tr>
+          <tr><td data-label="Headline"><em>“The Case Against Homework in Primary Schools”</em></td><td data-label="Writer's main claim"><textarea aria-label="Claim 3"></textarea></td><td data-label="Evidence they'd need"><textarea aria-label="Evidence 3"></textarea></td></tr>
+          <tr><td data-label="Headline"><em>“Social Media Isn't the Problem. We Are.”</em></td><td data-label="Writer's main claim"><textarea aria-label="Claim 4"></textarea></td><td data-label="Evidence they'd need"><textarea aria-label="Evidence 4"></textarea></td></tr>
+          <tr><td data-label="Headline"><em>“Four-Day Weeks Aren't a Perk — They're the Future”</em></td><td data-label="Writer's main claim"><textarea aria-label="Claim 5"></textarea></td><td data-label="Evidence they'd need"><textarea aria-label="Evidence 5"></textarea></td></tr>
+        </tbody>
+      </table>
+      <div class="field"><label for="w-neutral">How is an opinion headline different from a neutral news headline? Rewrite one of the five as a neutral news headline.</label><textarea id="w-neutral" rows="3"></textarea></div>
+    </div>
+  </section>
+
+  <!-- HANDOUT A -->
+  <section class="handout" id="handout-a">
+    <div class="hhead">
+      <div class="kicker">Handout A · Block 1 hands-on — 30 minutes</div>
+      <h2>Research with AI, Summarise in Your Words</h2>
+    </div>
+    <div class="hbody">
+      <p class="intro">Use AI to research a topic, then close the AI and write a <strong>250-word summary in your own words</strong>. A summary reports what the source says. It adds no opinion.</p>
+
+      <h3>Your task (tick as you go)</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" id="a1"><label for="a1" style="font-weight:400;color:inherit">Pick a topic you're curious about.</label></li>
+        <li><input type="checkbox" id="a2"><label for="a2" style="font-weight:400;color:inherit">Use Claude to gather and explain the key points. Write your notes below.</label></li>
+        <li><input type="checkbox" id="a3"><label for="a3" style="font-weight:400;color:inherit"><strong>Close the AI window.</strong></label></li>
+        <li><input type="checkbox" id="a4"><label for="a4" style="font-weight:400;color:inherit">Write a 250-word summary from memory, in your own words.</label></li>
+        <li><input type="checkbox" id="a5"><label for="a5" style="font-weight:400;color:inherit">Reopen the AI and check: did you stay accurate?</label></li>
+      </ul>
+
+      <h3>My notes (while the AI is open)</h3>
+      <div class="field"><label for="a-topic">My topic</label><textarea id="a-topic" rows="2"></textarea></div>
+      <div class="field"><label for="a-sources">Sources the AI gave me (title / author / year). You will check these on Handout B.</label><textarea id="a-sources" rows="3"></textarea></div>
+      <div class="field"><label for="a-points">The 2–3 main points</label><textarea id="a-points" rows="4"></textarea></div>
+
+      <h3>Paraphrase, don't copy</h3>
+      <div class="compare two">
+        <div class="box good"><h4>✓ Paraphrase</h4><p>Read, understand, look away, then write the idea in a NEW sentence structure with your own vocabulary.</p></div>
+        <div class="box bad"><h4>✗ Copying / patch-writing</h4><p>Swapping a few words while keeping the original sentence shape. This is still copying, and AI text is not your own words.</p></div>
+      </div>
+      <div class="tip gray">
+        <p><strong>AI says:</strong> “Remote work reduces the spontaneous interactions that often lead to new ideas.”</p>
+        <p><strong>✗ Patch-writing:</strong> “Remote work lowers the unplanned interactions that frequently lead to new ideas.”</p>
+        <p style="margin-bottom:0"><strong>✓ Paraphrase:</strong> “When people work from home, they bump into colleagues less often, and those chance conversations are where many new ideas begin.”</p>
+      </div>
+
+      <h3>My 250-word summary (AI window closed)</h3>
+      <div class="field">
+        <textarea id="a-summary" rows="16" data-target="250" aria-label="My 250-word summary"></textarea>
+        <div class="counter" data-for="a-summary">0 / 250 words</div>
+      </div>
+
+      <h3>Reopen the AI and check</h3>
+      <div class="field"><label for="a-accuracy">Did I stay accurate? Did I copy any sentence shape? What did I fix?</label><textarea id="a-accuracy" rows="3"></textarea></div>
+    </div>
+  </section>
+
+  <!-- HANDOUT B -->
+  <section class="handout" id="handout-b">
+    <div class="hhead">
+      <div class="kicker">Handout B · Block 1 — 15 minutes</div>
+      <h2>Can You Trust What AI Told You? — Source Check</h2>
+    </div>
+    <div class="hbody">
+      <div class="tip blue" style="margin-top:18px">
+        <h3>Which sources do I check?</h3>
+        <p style="margin:0">The sources you used in <strong>your summary on Handout A</strong>: every source the AI gave you, and any fact or number in your summary. Check <strong>at least two</strong>.</p>
+      </div>
+
+      <h3>For each source, ask the three quick checks</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" id="b1"><label for="b1" style="font-weight:400;color:inherit"><strong>Does the source exist?</strong> I found it myself. (AI sometimes invents citations.)</label></li>
+        <li><input type="checkbox" id="b2"><label for="b2" style="font-weight:400;color:inherit"><strong>Is it recent enough?</strong> It has a date, and the information is not outdated.</label></li>
+        <li><input type="checkbox" id="b3"><label for="b3" style="font-weight:400;color:inherit"><strong>Does it actually say that?</strong> I read past the title and abstract, and it says what the AI claimed.</label></li>
+      </ul>
+      <p class="note">Find sources with <a href="https://scholar.google.com" target="_blank" rel="noopener">Google Scholar</a> or the references list at the bottom of a Wikipedia article.</p>
+
+      <h3>My source log</h3>
+      <table>
+        <thead><tr><th style="width:38%">Source or fact from my summary</th><th style="width:38%">What I found (title / author / year)</th><th>Verdict</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Source or fact from my summary"><textarea aria-label="Source 1"></textarea></td><td data-label="What I found"><textarea aria-label="Found 1"></textarea></td>
+              <td data-label="Verdict"><select aria-label="Verdict 1"><option value="">Choose…</option><option>Confirmed</option><option>Wrong</option><option>Can't find</option></select><span class="verdict-print">Confirmed / Wrong / Can't find</span></td></tr>
+          <tr><td data-label="Source or fact from my summary"><textarea aria-label="Source 2"></textarea></td><td data-label="What I found"><textarea aria-label="Found 2"></textarea></td>
+              <td data-label="Verdict"><select aria-label="Verdict 2"><option value="">Choose…</option><option>Confirmed</option><option>Wrong</option><option>Can't find</option></select><span class="verdict-print">Confirmed / Wrong / Can't find</span></td></tr>
+          <tr><td data-label="Source or fact from my summary"><textarea aria-label="Source 3"></textarea></td><td data-label="What I found"><textarea aria-label="Found 3"></textarea></td>
+              <td data-label="Verdict"><select aria-label="Verdict 3"><option value="">Choose…</option><option>Confirmed</option><option>Wrong</option><option>Can't find</option></select><span class="verdict-print">Confirmed / Wrong / Can't find</span></td></tr>
+        </tbody>
+      </table>
+      <p class="note"><strong>Confirmed</strong> → keep it in your summary. <strong>Wrong</strong> or <strong>Can't find</strong> → fix it or take it out.</p>
+    </div>
+  </section>
+
+  <!-- HANDOUT C -->
+  <section class="handout" id="handout-c">
+    <div class="hhead">
+      <div class="kicker">Handout C · Block 2 — Workshop #6 (35 min) + Fishbowl (15 min)</div>
+      <h2>Editorial Planner &amp; Fishbowl Notes</h2>
+    </div>
+    <div class="hbody">
+      <p class="intro">Plan your 300-word opinion editorial here, then draft it. Take a clear stance and back it with evidence — persuasive, but honest.</p>
+
+      <div class="field"><label for="c-stance">My topic &amp; stance — my thesis, in one sentence (not “it depends”)</label><textarea id="c-stance" rows="3"></textarea></div>
+      <div class="field"><label for="c-hook">Hook — how I'll open</label><textarea id="c-hook" rows="3"></textarea></div>
+      <div class="field"><label for="c-r1">Reason 1 + evidence</label><textarea id="c-r1" rows="4"></textarea></div>
+      <div class="field"><label for="c-r2">Reason 2 + evidence</label><textarea id="c-r2" rows="4"></textarea></div>
+      <div class="field"><label for="c-counter">The opposing view — and my answer to it</label><textarea id="c-counter" rows="4"></textarea></div>
+      <div class="field"><label for="c-cta">Call to action — what should change?</label><textarea id="c-cta" rows="3"></textarea></div>
+
+      <h3>Before you draft: credibility check</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" id="cc1"><label for="cc1" style="font-weight:400;color:inherit">My strongest point comes first — it isn't buried in the middle.</label></li>
+        <li><input type="checkbox" id="cc2"><label for="cc2" style="font-weight:400;color:inherit">I use concrete examples, not abstractions, and rhetorical questions only sparingly.</label></li>
+        <li><input type="checkbox" id="cc3"><label for="cc3" style="font-weight:400;color:inherit">I don't exaggerate or invent statistics.</label></li>
+        <li><input type="checkbox" id="cc4"><label for="cc4" style="font-weight:400;color:inherit">I concede what's true on the other side.</label></li>
+        <li><input type="checkbox" id="cc5"><label for="cc5" style="font-weight:400;color:inherit">I attack the idea, never the person.</label></li>
+      </ul>
+
+      <h3>Fishbowl listening notes</h3>
+      <p style="margin:0">As your partner reads their editorial, listen as a writer. Be specific and kind — name the line you mean.</p>
+      <table>
+        <thead><tr><th style="width:38%">Listen for…</th><th>What I noticed</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Listen for…"><strong>What worked?</strong><br>Most convincing moment</td><td data-label="What I noticed"><textarea aria-label="What worked"></textarea></td></tr>
+          <tr><td data-label="Listen for…"><strong>Where's the proof?</strong><br>Claims needing evidence</td><td data-label="What I noticed"><textarea aria-label="Where's the proof"></textarea></td></tr>
+          <tr><td data-label="Listen for…"><strong>The other side</strong><br>Was it addressed fairly?</td><td data-label="What I noticed"><textarea aria-label="The other side"></textarea></td></tr>
+          <tr><td data-label="Listen for…"><strong>The voice</strong><br>Does it sound like a real person?</td><td data-label="What I noticed"><textarea aria-label="The voice"></textarea></td></tr>
+        </tbody>
+      </table>
+
+    </div>
+  </section>
+
+  <!-- HANDOUT D -->
+  <section class="handout" id="handout-d">
+    <div class="hhead">
+      <div class="kicker">Handout D · Block 2 — AI Comparison (15 min) + Wrap-up</div>
+      <h2>AI Comparison &amp; Wrap-up</h2>
+    </div>
+    <div class="hbody">
+      <p class="intro">Generate an AI editorial on <strong>your</strong> topic. Put the two side by side and judge honestly.</p>
+      <table>
+        <thead><tr><th style="width:30%">Question</th><th>My version</th><th>The AI version</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Question"><strong>Specific?</strong><br>Real experience and examples, or smooth but generic?</td><td data-label="My version"><textarea aria-label="Mine specific"></textarea></td><td data-label="The AI version"><textarea aria-label="AI specific"></textarea></td></tr>
+          <tr><td data-label="Question"><strong>Voice?</strong><br>A real, recognisable person?</td><td data-label="My version"><textarea aria-label="Mine voice"></textarea></td><td data-label="The AI version"><textarea aria-label="AI voice"></textarea></td></tr>
+          <tr><td data-label="Question"><strong>Claims?</strong><br>Confident — but verifiable?</td><td data-label="My version"><textarea aria-label="Mine claims"></textarea></td><td data-label="The AI version"><textarea aria-label="AI claims"></textarea></td></tr>
+          <tr><td data-label="Question"><strong>Conviction?</strong><br>Does it take a real stance, or a risk?</td><td data-label="My version"><textarea aria-label="Mine conviction"></textarea></td><td data-label="The AI version"><textarea aria-label="AI conviction"></textarea></td></tr>
+        </tbody>
+      </table>
+      <div class="field"><label for="d-edge">Discuss: What can you write that the AI can't? (Think: lived experience, a specific local example, a real stance.)</label><textarea id="d-edge" rows="4"></textarea></div>
+
+      <h3>Today I learned to… (tick what you can now do)</h3>
+      <ul class="checklist">
+        <li><input type="checkbox" id="d1"><label for="d1" style="font-weight:400;color:inherit">Summarise without copying</label></li>
+        <li><input type="checkbox" id="d2"><label for="d2" style="font-weight:400;color:inherit">Verify AI's claims</label></li>
+        <li><input type="checkbox" id="d3"><label for="d3" style="font-weight:400;color:inherit">Argue with credibility</label></li>
+      </ul>
+
+      <div class="reminder">
+        <h3>Writing Task 7 (due before Week 10)</h3>
+        <ul>
+          <li>Explain in detail how your editorial was different from the AI version. Consider all parts of it — use your notes in the table above.</li>
+          <li>If you did this in groups/pairs, please mention all names in the submission field.</li>
+          <li>Complete Process Journal Entry 8.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>Approach International Student Center · Expository Writing with AI · Week 9 · Fall Quarter 2026</footer>
+</main>
+
+<script>
+(function(){
+  var KEY = "week9-handouts-fall2026";
+  var fields = document.querySelectorAll("input, textarea, select");
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e) { store = {}; }
+
+  function idOf(el, i){ return el.id || el.getAttribute("aria-label") || ("f" + i); }
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(store)); } catch(e) {} }
+
+  fields.forEach(function(el, i){
+    var k = idOf(el, i);
+    if (k in store) { if (el.type === "checkbox") el.checked = !!store[k]; else el.value = store[k]; }
+    el.addEventListener("input", function(){ store[k] = el.type === "checkbox" ? el.checked : el.value; save(); count(); });
+    el.addEventListener("change", function(){ store[k] = el.type === "checkbox" ? el.checked : el.value; save(); });
+  });
+
+  function count(){
+    document.querySelectorAll(".counter").forEach(function(c){
+      var ta = document.getElementById(c.dataset.for);
+      var t = +ta.dataset.target;
+      var n = (ta.value.trim().match(/\S+/g) || []).length;
+      c.textContent = n + " / " + t + " words";
+      c.classList.toggle("ok", Math.abs(n - t) <= 25);
+    });
+  }
+  count();
+
+  document.getElementById("clear").addEventListener("click", function(){
+    if (!window.confirm("Clear everything you typed on this page?")) return;
+    store = {}; save();
+    fields.forEach(function(el){ if (el.type === "checkbox") el.checked = false; else el.value = ""; });
+    count();
+  });
+})();
+</script>
+</body>
+</html>
